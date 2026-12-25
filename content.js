@@ -1,11 +1,3 @@
-/* =====================================================================
-   CONTENT FILE: edit this file to change what the website says.
-   แก้เนื้อหาเว็บที่ไฟล์นี้ไฟล์เดียว (ไม่ต้องแตะ index.html หรือ style.css)
-
-   Rules: keep the quotes "..." around text and the commas between items.
-   ข้อควรระวัง: ข้อความต้องอยู่ใน "..." และคั่นแต่ละรายการด้วย ,
-   ===================================================================== */
-
 window.SITE = {
   name: "Tunggun Suanploy",
   role: "Computer Engineering and Digital Technology (CEDT) student, Chulalongkorn University",
