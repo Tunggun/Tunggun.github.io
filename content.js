@@ -17,8 +17,9 @@ window.SITE = {
   links: [],
 
   intro: [
-    "I'm a first-year CEDT student at Chulalongkorn University working across robotics, embedded systems and AI.",
-    "I'm currently a student participant in True Alpha Co-Build, a humanoid robotics program by True Corporation. I'll study frontend and backend development in Semester 2, and I'm looking for a summer internship after it ends."
+    "Hi, I'm Tung. I got into programming by making games in Roblox, where I found out how much I enjoy writing code that builds things. Hackathons made it clear: what I love most is taking a new idea and developing it until it actually works.",
+    "I'm a first-year Computer Engineering and Digital Technology (CEDT) student at Chulalongkorn University, with projects across AI, IoT and robotics. I led Whiseer AEYE, a device that reads books aloud and answers questions by voice, because I saw that few people were building innovations for visually impaired readers. It reached the national final of NSC 2025. I'm now a student participant in True Alpha Co-Build, a humanoid robotics program by True Corporation.",
+    "Outside class, I'm usually hunting for the next idea to build for a case competition or hackathon. This summer I'm open to internships in different roles, because I want to find out which kind of work fits me best."
   ],
 
   experience: [
